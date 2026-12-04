@@ -1,0 +1,6 @@
+{
+  "name": "Publishing and Marketing",
+  "description": "Publishing, translation, submission materials, website creation, social media services and cover design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
